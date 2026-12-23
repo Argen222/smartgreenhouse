@@ -1,0 +1,12 @@
+{
+  "description": "Панель управления умной теплицей: датчики, полив, климат, расписание и растения.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  },
+  "title": "Умная Теплица",
+  "language": "ru"
+}
